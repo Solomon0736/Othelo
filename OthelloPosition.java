@@ -18,7 +18,7 @@ public class OthelloPosition {
     /**
      * The representation of the board. For convenience, the array actually has two
      * columns and two rows more that the actual game board. The 'middle' is used
-     * for the board. The first index is for rows, and the second for columns. This
+     * for the board. The first index  is for rows, and the second for columns. This
      * means that for a standard 8x8 game board, <code>board[1][1]</code> represents
      * the upper left corner, <code>board[1][8]</code> the upper right corner,
      * <code>board[8][1]</code> the lower left corner, and <code>board[8][8]</code>
@@ -325,7 +325,21 @@ public class OthelloPosition {
      */
     public OthelloPosition makeMove(OthelloAction action) throws IllegalMoveException {
 
-        /*
+        if (action == null){
+            throw new IllegalMoveException(null);
+        }
+        int row= action.getRow();
+        int column= action.getColumn();
+
+        if (row < 1 || row > BOARD_SIZE || column < 1 || column > BOARD_SIZE) {
+            throw new IllegalMoveException(null);
+        }
+        LinkedList<OthelloAction> move = getMoves();
+
+        for (OthelloAction movabel : moves) {
+
+        }
+            /*
          * TODO: write the code for this method and whatever helper functions it needs.
          */
     }
