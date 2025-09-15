@@ -2,7 +2,7 @@
  * This interface defines the mandatory methods for game playing algorithms,
  * i.e., algorithms that take an <code>OthelloAlgorithm</code> and return a
  * suggested move for the player who has the move.
- * 
+
  * The algorithm only defines the search method. The heuristic evaluation of
  * positions is given by an <code>OthelloEvaluator</code> which is given to the
  * algorithm.
